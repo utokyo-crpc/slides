@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDTMとRWDの診療接点</title>
+<style>
+:root{
+  --ink:#212121; --sub:#424242; --mid:#616161;
+  --blue:#3F51B5; --tint:#E8EAF6; --pale:#F3F4FB; --rule:#DDE0EE;
+  --red:#E53935; --bg:#FAFAFA; --hl:#FFF3B0; --hlline:#F9A825;
+  --green:#2E7D32; --greenbg:#E8F5E9; --amber:#8D5B00; --amberbg:#FFF3E0; --warnbg:#FDECEA; --warnink:#B71C1C;
+  --mono:"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#E0E0E0;color:var(--ink);
+  font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo","Noto Sans JP",sans-serif;line-height:1.55}
+.deck{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden}
+.slide{width:1280px;height:720px;background:var(--bg);position:absolute;left:50%;top:50%;
+  transform-origin:center;display:none;flex-direction:column;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.slide.on{display:flex}
+.bar{height:6px;flex:none;background:linear-gradient(to right,#4285F4 0 25%,#34A853 25% 50%,#FBBC04 50% 75%,#EA4335 75% 100%)}
+.hd{background:#fff;border-bottom:1px solid var(--rule);padding:18px 48px 14px;flex:none}
+.hd h2{margin:0;font-size:32px;color:var(--blue);line-height:1.35}
+.hd .sub{color:var(--mid);font-size:17px;margin-top:2px}
+.bd{flex:1;padding:24px 48px 12px;display:flex;flex-direction:column;gap:16px;min-height:0;font-size:21px}
+.ft{flex:none;display:flex;justify-content:space-between;color:var(--mid);font-size:13px;padding:8px 48px 12px}
+.card{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:16px 20px;min-width:0}
+.card h3{margin:0 0 8px;font-size:21px;display:flex;gap:10px;align-items:baseline}
+.tag{font-size:14px;font-weight:normal;padding:1px 10px;border-radius:4px;background:var(--tint);color:var(--blue);white-space:nowrap}
+.tag.rwd{background:var(--greenbg);color:var(--green)}
+.tag.red{background:var(--warnbg);color:var(--warnink)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.g4{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+code,.v{font-family:var(--mono);font-size:.88em;color:var(--blue);background:var(--pale);padding:0 5px;border-radius:3px}
+ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+p{margin:0}
+.lead{color:var(--sub)}
+.em{color:var(--red)}
+dl{margin:0;display:grid;grid-template-columns:5.5em 1fr;gap:6px 12px;font-size:18px}
+dt{color:var(--mid)}
+dd{margin:0}
+/* 表紙 */
+.cover .bd{justify-content:center;gap:22px;padding:0 96px}
+.cover h1{margin:0;font-size:50px;color:var(--blue);line-height:1.3}
+.cover .q{font-size:25px;color:var(--sub)}
+.cover .src{font-size:17px;color:var(--mid);border-top:1px solid var(--rule);padding-top:16px}
+/* 比較表 */
+table.cmp{border-collapse:collapse;width:100%;font-size:17px;background:#fff}
+table.cmp th,table.cmp td{border:1px solid var(--rule);padding:6px 10px;text-align:center}
+table.cmp thead th{background:var(--tint);color:var(--blue);font-family:var(--mono);font-size:15px;font-weight:normal}
+table.cmp tbody th{text-align:left;font-weight:normal;color:var(--sub)}
+table.cmp td.sd{background:var(--hl);outline:2px solid var(--hlline);outline-offset:-2px}
+.m{display:inline-block;min-width:2.6em;padding:0 6px;border-radius:4px;font-size:15px}
+.y{color:var(--green);background:var(--greenbg)}
+.p{color:var(--amber);background:var(--amberbg)}
+.n{color:var(--warnink);background:var(--warnbg)}
+.na{color:#BDBDBD}
+.legend{display:flex;gap:18px;font-size:14px;color:var(--mid)}
+/* 診療の図 */
+.flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.flow span{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:6px 12px;font-size:17px}
+.flow span.lost{border-color:var(--red);color:var(--warnink);background:var(--warnbg)}
+.flow i{font-style:normal;color:var(--mid)}
+.vars{display:flex;flex-wrap:wrap;gap:8px}
+.vars span{font-size:17px;background:var(--hl);border:1px solid var(--hlline);border-radius:4px;padding:2px 10px}
+.step{display:grid;grid-template-columns:8.5em 1fr;gap:14px;align-items:start}
+.step .tag{justify-self:start;font-size:15px;padding:3px 10px}
+.nav{position:fixed;right:14px;bottom:10px;font-size:12px;color:#757575;font-family:var(--mono)}
+@media print{
+  @page{size:1280px 720px;margin:0}
+  html,body{background:#fff;height:auto}
+  .deck{position:static;display:block}
+  .slide{display:flex!important;position:relative;left:0;top:0;transform:none!important;box-shadow:none;break-after:page}
+  .nav{display:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="deck">
+
+<section class="slide cover">
+  <div class="bar"></div>
+  <div class="bd">
+    <h1>SDTMは「1人の患者を1施設で<br>1人の医師が診る」前提でできている</h1>
+    <p class="q">RWDの規制提出で、診療ごとの医師・施設・退院時の状態をどう残すか</p>
+    <p class="src">PHUSE Connect EU 2025（Hamburg）PRE_RE01「Encounters with Real World Data」<br>Jeffrey Abolafia（Pinnacle21 by Certara）、Sarah Ferko（IBM Consulting）、Ingeborg Holt（Orizaba Solutions）<br>要約：齋藤俊樹（東京大学病院 臨床研究推進センター）2026-11-27</p>
+  </div>
+  <div class="ft"><span>AMED齋藤班 北山小班</span><span>1</span></div>
+</section>
+
+<section class="slide">
+  <div class="bar"></div>
+  <div class="hd"><h2>要点</h2><div class="sub">SDTMIG v3.4 を、FHIR R4・OMOP v5.4・PCORnet v7.0・Sentinel v8.2.1 と比べた</div></div>
+  <div class="bd">
+    <div class="g4">
+      <div class="card"><h3><span class="tag">前提</span>RCTのための設計</h3><p>来院はプロトコルで決まる。DMの<code>SITEID</code>・<code>INVID</code>は被験者1人に1件だけ。</p></div>
+      <div class="card"><h3><span class="tag red">不足</span>SVは時点しか持たない</h3><p>その来院を誰がどこで診たか、どう退院したかを、標準の形で書けない。</p></div>
+      <div class="card"><h3><span class="tag rwd">比較</span>RWD標準はすべて持つ</h3><p>医療提供者・施設を別の表で持ち、診療接点から参照する。退院時の状態も持つ。</p></div>
+      <div class="card"><h3><span class="tag">提案</span>ドメインを足しSVにつなぐ</h3><p>長期的にはFHIRと同じ多重度。ただしSAS XPTでは無理で、JSONでの提出が前提。</p></div>
+    </div>
+    <p class="lead">非ランダム化のRWD研究では、どの施設のどの専門の医師が診たかが、バイアスを調べる手がかりになる。SDTMにはその置き場がない。</p>
+  </div>
+  <div class="ft"><span>PHUSE EU 2025 PRE_RE01 の要約</span><span>2</span></div>
+</section>
+
+<section class="slide">
+  <div class="bar"></div>
+  <div class="hd"><h2>RCTとRWDで「来院」の意味が違う</h2><div class="sub">発表 p12 の比較から</div></div>
+  <div class="bd">
+    <div class="g2">
+      <div class="card"><h3><span class="tag">RCT</span>プロトコルが起点</h3>
+        <dl>
+          <dt>来院</dt><dd>評価スケジュール（SoA）どおり</dd>
+          <dt>施設と医師</dt><dd>1施設・1人の治験責任医師に割り当てる</dd>
+          <dt>時点</dt><dd><code>VISIT</code>・<code>VISITNUM</code>と試験日</dd>
+          <dt>有害事象</dt><dd>来院ごとに尋ねて前向きに集める</dd>
+          <dt>記録</dt><dd>標準化されたCRF</dd>
+        </dl></div>
+      <div class="card"><h3><span class="tag rwd">RWD</span>患者の受診が起点</h3>
+        <dl>
+          <dt>来院</dt><dd>必要、標準治療、保険償還で決まる</dd>
+          <dt>施設と医師</dt><dd class="em">受診のたびに変わりうる</dd>
+          <dt>時点</dt><dd>暦日。複数日にわたる、同日に複数件もある</dd>
+          <dt>有害事象</dt><dd>体系的には尋ねない。報告に頼る</dd>
+          <dt>記録</dt><dd>施設ごとに異なる非標準の電子システム</dd>
+        </dl></div>
+    </div>
+    <div class="flow"><span>A病院 内科</span><i>→</i><span>B診療所</span><i>→</i><span>C病院 救急・入院</span><i>→</i><span>退院：転院</span><i>　SDTMでは</i><span class="lost">DMの1施設・1医師に寄せる</span></div>
+  </div>
+  <div class="ft"><span>PHUSE EU 2025 PRE_RE01 の要約</span><span>3</span></div>
+</section>
+
+<section class="slide">
+  <div class="bar"></div>
+  <div class="hd"><h2>SDTMの今の限界</h2><div class="sub">SV・DM・HO と BIMO の施設一覧（発表 p9〜13）</div></div>
+  <div class="bd">
+    <div class="g2">
+      <div class="card"><h3><span class="tag">DM</span>1人に1件</h3><ul>
+        <li>医療提供者は1名、専門分野は書けない</li>
+        <li>施設も1か所だけ</li>
+        <li><code>SITEID</code>・<code>INVID</code>の付け方に標準がない</li></ul></div>
+      <div class="card"><h3><span class="tag">SV・HO</span>誰がどこで、がない</h3><ul>
+        <li>SVに来院時の医療提供者・施設の変数がない</li>
+        <li>HOにも医療提供者と所在地がない。補足ドメイン頼み</li>
+        <li>退院時の状態はAEにはあるが、DSはSVにつながらない</li></ul></div>
+    </div>
+    <div class="card"><h3><span class="tag">BIMO</span>FDAの施設一覧とDMの突き合わせ</h3>
+      <p>BIMOの<code>SITEID</code>・治験責任医師名とDMを一致させる明文の規則がない。<code>SITEID</code>は機械で照合できるが、氏名は書式が違い照合しにくい。FDAのBIMOファイルの標準化が解決につながる可能性がある。</p></div>
+  </div>
+  <div class="ft"><span>PHUSE EU 2025 PRE_RE01 の要約</span><span>4</span></div>
+</section>
+
+<section class="slide">
+  <div class="bar"></div>
+  <div class="hd"><h2>他の標準との比較</h2><div class="sub">発表 p26。黄色の列がSDTM</div></div>
+  <div class="bd">
+    <table class="cmp">
+      <thead><tr><th style="text-align:left">概念</th><th>BIMO</th><th>SDTM</th><th>FHIR</th><th>OMOP</th><th>PCORnet</th><th>Sentinel</th></tr></thead>
+      <tbody>
+        <tr><th>医療提供者の一意な識別</th><td><span class="m p">1件</span></td><td class="sd"><span class="m p">1件</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td></tr>
+        <tr><th>医療提供者の専門分野</th><td><span class="m n">なし</span></td><td class="sd"><span class="m n">なし</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td></tr>
+        <tr><th>一意の施設ID</th><td><span class="m p">1件</span></td><td class="sd"><span class="m p">1件</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td></tr>
+        <tr><th>施設の所在地</th><td><span class="m y">あり</span></td><td class="sd"><span class="m n">なし</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td></tr>
+        <tr><th>施設種別</th><td><span class="m y">あり</span></td><td class="sd"><span class="m n">なし</span></td><td><span class="m y">あり</span></td><td><span class="m n">なし</span></td><td><span class="m y">あり</span></td><td><span class="m p">導出</span></td></tr>
+        <tr><th>診療接点・来院の一意ID</th><td class="na">―</td><td class="sd"><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td></tr>
+        <tr><th>診療接点ごとの医療提供者</th><td class="na">―</td><td class="sd"><span class="m p">前提</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td></tr>
+        <tr><th>診療接点ごとの施設</th><td class="na">―</td><td class="sd"><span class="m p">前提</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td></tr>
+        <tr><th>診療接点の退院時の状態</th><td class="na">―</td><td class="sd"><span class="m p">AEのみ</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td><td><span class="m y">あり</span></td></tr>
+      </tbody>
+    </table>
+    <div class="legend"><span>「1件」＝患者1人に1件だけ</span><span>「前提」＝DMの1施設・1医師で補う</span><span>「導出」＝診療接点の種別から導ける</span></div>
+  </div>
+  <div class="ft"><span>PHUSE EU 2025 PRE_RE01 の要約</span><span>5</span></div>
+</section>
+
+<section class="slide">
+  <div class="bar"></div>
+  <div class="hd"><h2>RWD標準は診療接点から医師と施設をたどれる</h2><div class="sub">発表 p15〜21</div></div>
+  <div class="bd">
+    <div class="g2">
+      <div class="card"><h3><span class="tag">HL7 FHIR R4</span></h3><p><code>Encounter</code>が<code>participant</code>・<code>location</code>・<code>serviceProvider</code>・<code>hospitalization.dischargeDisposition</code>を持つ。<code>Practitioner</code>・<code>Organization</code>・<code>Location</code>は独立のリソース。</p></div>
+      <div class="card"><h3><span class="tag">OMOP v5.4</span></h3><p><code>visit_occurrence</code>から<code>provider</code>・<code>care_site</code>・<code>location</code>を参照する。</p></div>
+      <div class="card"><h3><span class="tag">PCORnet v7.0</span></h3><p><code>ENCOUNTER</code>が<code>PROVIDERID</code>・<code>FACILITYID</code>・<code>FACILITY_LOCATION</code>を持つ。診断・処置・処方も<code>PROVIDERID</code>を持つ。</p></div>
+      <div class="card"><h3><span class="tag">Sentinel v8.2.1</span></h3><p>Encounterの必須項目に<code>FacilityID</code>。診断・処置・処方は<code>ProviderID</code>と<code>EncounterID</code>の両方を持つ。入院なら退院時の転帰・DRGも。</p></div>
+    </div>
+  </div>
+  <div class="ft"><span>PHUSE EU 2025 PRE_RE01 の要約</span><span>6</span></div>
+</section>
+
+<section class="slide">
+  <div class="bar"></div>
+  <div class="hd"><h2>SDTMが対応すべきこと</h2><div class="sub">発表 p23・27・28 の提案</div></div>
+  <div class="bd">
+    <div class="card step"><span class="tag">変数とドメイン</span><div style="display:grid;gap:8px">
+      <p>医療提供者と施設のドメインを足してSVにつなぐ。SVに足す変数として次の6つを推奨。</p>
+      <div class="vars"><span>医療提供者ID</span><span>専門分野</span><span>施設ID</span><span>施設の所在地</span><span>施設種別</span><span>退院時の状態</span></div></div></div>
+    <div class="card step"><span class="tag">BIMOとDM</span><p>RWDで<code>SITEID</code>・<code>INVNAM</code>・<code>INVID</code>に何を入れるか（かかりつけ医、初診の施設など）を決め直す。</p></div>
+    <div class="card step"><span class="tag">長期 案1</span><p><code>SITEID</code>を主な施設、<code>INVID</code>をかかりつけ医と定義し直し、ほかは補足変数で持つ。</p></div>
+    <div class="card step"><span class="tag red">長期 案2</span><p>各ドメインにFHIRと同じ多重度を持たせる。SAS XPTでは無理で、JSONでの提出と表形式に限らない仕様が前提。</p></div>
+    <p class="lead">当面は、データを整形する前に規制当局と早めに相談する。既存のRWD標準を使う方が容易な場合もある、と発表者も認めている。</p>
+  </div>
+  <div class="ft"><span>PHUSE EU 2025 PRE_RE01 の要約</span><span>7</span></div>
+</section>
+
+<section class="slide">
+  <div class="bar"></div>
+  <div class="hd"><h2>齋藤班での論点</h2><div class="sub">発表の内容ではなく、研究開発項目(1)(2)に当てはめた整理</div></div>
+  <div class="bd">
+    <div class="flow"><span>JASPEHR（FHIR）<br><code>Encounter</code>・<code>Practitioner</code>・<code>Organization</code></span><i>→ 変換 →</i><span>SDTM<br>SV・DM</span><i>→</i><span class="lost">医師・施設・退院時の状態が落ちる</span></div>
+    <div class="g2">
+      <div class="card"><h3><span class="tag">項目(1)(2)</span>変換仕様で決めること</h3><ul>
+        <li>落ちる情報を補足ドメイン・非標準変数で残すか</li>
+        <li>FHIRのまま並べて渡すか</li>
+        <li>SS-MIX2から作る場合も、多施設の受診は1施設に寄る</li></ul></div>
+      <div class="card"><h3><span class="tag">市販後安全対策</span>なぜ要るか</h3><ul>
+        <li>どの施設・診療科で事象が記録されたかが、バイアスと品質の判断材料</li>
+        <li>案2の前提となるDataset-JSONへの移行を、CDISC・PMDAの動きと合わせて見る</li></ul></div>
+    </div>
+  </div>
+  <div class="ft"><span>AMED齋藤班 北山小班 2026-11-27</span><span>8</span></div>
+</section>
+
+</div>
+<div class="nav" id="nav"></div>
+<script>
+(function(){
+  var s=[].slice.call(document.querySelectorAll('.slide')),i=0,nav=document.getElementById('nav');
+  function fit(){var k=Math.min(innerWidth/1280,innerHeight/720)*0.98;s.forEach(function(e){e.style.transform='translate(-50%,-50%) scale('+k+')'})}
+  function go(n){i=Math.max(0,Math.min(s.length-1,n));s.forEach(function(e,j){e.classList.toggle('on',j===i)});nav.textContent=(i+1)+' / '+s.length;history.replaceState(null,'','#'+(i+1))}
+  addEventListener('resize',fit);
+  addEventListener('keydown',function(e){if(['ArrowRight','PageDown',' '].indexOf(e.key)>=0){go(i+1);e.preventDefault()}else if(['ArrowLeft','PageUp'].indexOf(e.key)>=0){go(i-1);e.preventDefault()}else if(e.key==='Home')go(0);else if(e.key==='End')go(s.length-1)});
+  document.addEventListener('click',function(e){if(e.target.closest('a'))return;go(e.clientX>innerWidth/2?i+1:i-1)});
+  fit();go((parseInt(location.hash.slice(1),10)||1)-1);
+})();
+</script>
+</body>
+</html>
