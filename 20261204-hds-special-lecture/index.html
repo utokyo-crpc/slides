@@ -333,6 +333,57 @@ section:not([data-src]) .iconrow h3 {font-size:42px;}
 .speed-work span {font-size:32px;width:115px;flex:none;}
 .speed-work i {display:block;width:180px;height:50px;background:#3F51B5;border-radius:5px;}
 
+/* === 視認性の見直し（2026-12-04 本番前、Claude）。中身は変えず、文字・余白・図の大きさだけを整える ===
+   会場の後方からの見え方を基準に、本文の下限を40px前後に上げ、余白は図と文字に回す。借用スライド（data-src）には効かない。 */
+section:is(:not([data-src]), [data-src="hds-intro"]) { padding: 52px 110px 104px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .slide-title { font-size: 64px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .hd .sub { font-size: 38px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .body { gap: 44px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .key { font-size: 46px; padding: 26px 40px; line-height: 1.4; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .bl { gap: 26px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .bl .i1 { font-size: 46px; padding-left: 62px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .bl .i2 { font-size: 38px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .card { padding: 40px 48px; gap: 20px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .card .ct { font-size: 44px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .card p { font-size: 42px; line-height: 1.5; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .flow { gap: 28px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .flow .arr { font-size: 72px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .fbox { padding: 40px 40px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .fbox .lab { font-size: 46px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .fbox .txt { font-size: 38px; margin-top: 8px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .step .h { font-size: 48px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .step .s { font-size: 38px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .iconrow h3 { font-size: 46px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .iconrow p { font-size: 38px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .iconrow > div { padding: 32px 24px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .chart img { max-height: 700px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .src, section:is(:not([data-src]), [data-src="hds-intro"]) .note { font-size: 28px; line-height: 1.4; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .intro-card h3 { font-size: 50px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .intro-card p { font-size: 40px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .intro-context { font-size: 36px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .ptosh-stats span { font-size: 34px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .ptosh-trials { font-size: 46px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .intro-groups > div { font-size: 36px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .amed-title { font-size: 40px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .amed-projects p { font-size: 36px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .speed-compare p { font-size: 42px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .speed-work span { font-size: 36px; }
+/* 文字だけのスライドは余白が大きいので、さらに一段大きくする */
+section:is(:not([data-src]), [data-src="hds-intro"]) .bl .i1 { font-size: 54px; padding-left: 72px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .bl { gap: 34px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .steps.one .h { font-size: 56px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .steps.one .s { font-size: 42px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .steps.one { gap: 56px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .intro-card { padding: 48px 40px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .intro-card h3 { font-size: 56px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .intro-card p { font-size: 44px; line-height: 1.6; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .card .ct { font-size: 50px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .card p { font-size: 46px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .big .q2 { font-size: 46px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .closing p { font-size: 44px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .closing { font-size: 60px; }
+section:is(:not([data-src]), [data-src="hds-intro"]) .closing strong { font-size: 110px; }
+
 deck-stage > section[data-src="jcmi"] .grp { border: 3px solid var(--blue); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
 deck-stage > section[data-src="jcmi"] .grp .gh { background: var(--blue); color: #FAFAFA; font-size: 32px; font-weight: 700; padding: 14px 28px; }
 deck-stage > section[data-src="jcmi"] .grp .it { display: flex; justify-content: space-between; align-items: center; gap: 20px;
