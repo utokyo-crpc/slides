@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1080pt" height="374.4pt" viewBox="0 0 1080 374.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T12:46:42.042819</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 374.4 
+L 1080 374.4 
+L 1080 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 82.96 330 
+L 518.28 330 
+L 518.28 44.352 
+L 82.96 44.352 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m687ab4c34b" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m687ab4c34b" x="99.703077" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="99.703077" y="351.96" transform="rotate(-0 99.703077 351.96)">1950</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="155.513333" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="155.513333" y="351.96" transform="rotate(-0 155.513333 351.96)">1960</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="211.32359" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="211.32359" y="351.96" transform="rotate(-0 211.32359 351.96)">1970</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="267.133846" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="267.133846" y="351.96" transform="rotate(-0 267.133846 351.96)">1980</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="322.944103" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="322.944103" y="351.96" transform="rotate(-0 322.944103 351.96)">1990</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="378.754359" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="378.754359" y="351.96" transform="rotate(-0 378.754359 351.96)">2000</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="434.564615" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="434.564615" y="351.96" transform="rotate(-0 434.564615 351.96)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="490.374872" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="490.374872" y="351.96" transform="rotate(-0 490.374872 351.96)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="mf9c3bafb51" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf9c3bafb51" x="82.96" y="274.868298" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="75.96" y="282.348298" transform="rotate(-0 75.96 282.348298)">100</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mf9c3bafb51" x="82.96" y="210.76143" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="75.96" y="218.24143" transform="rotate(-0 75.96 218.24143)">150</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mf9c3bafb51" x="82.96" y="146.654561" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="75.96" y="154.134561" transform="rotate(-0 75.96 154.134561)">200</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mf9c3bafb51" x="82.96" y="82.547693" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="75.96" y="90.027693" transform="rotate(-0 75.96 90.027693)">250</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle; fill: #212121" x="35.598594" y="187.176" transform="rotate(-90 35.598594 187.176)">万人</text>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 82.96 59.624102 
+L 88.541026 59.261001 
+L 94.122051 57.336 
+L 99.703077 103.381528 
+L 105.284103 129.00094 
+L 110.865128 145.992722 
+L 116.446154 163.573646 
+L 122.027179 176.197571 
+L 127.608205 181.183546 
+L 133.189231 189.57052 
+L 138.770256 202.207907 
+L 144.351282 191.084596 
+L 149.932308 194.595216 
+L 155.513333 197.165517 
+L 161.094359 199.302712 
+L 166.675385 195.553229 
+L 172.25641 190.308646 
+L 177.837436 182.969692 
+L 183.418462 169.259028 
+L 188.999487 228.586473 
+L 194.580513 154.9055 
+L 200.161538 163.086562 
+L 205.742564 160.781792 
+L 211.32359 155.086025 
+L 216.904615 146.529809 
+L 222.485641 141.694998 
+L 228.066667 134.861077 
+L 233.647692 142.80956 
+L 239.228718 159.291307 
+L 244.809744 168.115361 
+L 250.390769 178.054105 
+L 255.971795 184.010531 
+L 261.552821 192.480715 
+L 267.133846 200.903204 
+L 272.714872 206.984894 
+L 278.295897 208.787964 
+L 283.876923 209.647637 
+L 289.457949 212.071774 
+L 295.038974 219.534198 
+L 300.62 225.769361 
+L 306.201026 230.421981 
+L 311.782051 234.608416 
+L 317.363077 243.224892 
+L 322.944103 246.458057 
+L 328.525128 246.245223 
+L 334.106154 248.073038 
+L 339.687179 250.727959 
+L 345.268205 244.311375 
+L 350.849231 250.884124 
+L 356.430256 248.38511 
+L 362.011282 250.294212 
+L 367.592308 248.822062 
+L 373.173333 252.088692 
+L 378.754359 250.437555 
+L 384.335385 252.987085 
+L 389.91641 255.141974 
+L 395.497436 259.019798 
+L 401.078462 260.672345 
+L 406.659487 266.851093 
+L 412.240513 262.986218 
+L 417.821538 263.352397 
+L 423.402564 263.180847 
+L 428.98359 265.888721 
+L 434.564615 265.726018 
+L 440.145641 268.354143 
+L 445.726667 270.094644 
+L 451.307692 271.045349 
+L 456.888718 274.405575 
+L 462.469744 274.134787 
+L 468.050769 277.786186 
+L 473.631795 281.773121 
+L 479.212821 285.330539 
+L 484.793846 292.14651 
+L 490.374872 295.275438 
+L 495.955897 299.020946 
+L 501.536923 304.260144 
+L 507.117949 309.833723 
+L 512.698974 315.105231 
+L 518.28 317.016 
+" clip-path="url(#p8b8802cdd6)" style="fill: none; stroke: #3f51b5; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 82.96 330 
+L 82.96 44.352 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 82.96 330 
+L 518.28 330 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 405.118376 260.568963 
+Q 460.803026 288.34546 515.487203 315.622903 
+" style="fill: none; stroke: #3f51b5; stroke-linecap: round"/>
+    <path d="M 510.919872 309.545117 
+L 515.487203 315.622903 
+L 507.884575 315.630096 
+" style="fill: none; stroke: #3f51b5; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: start; fill: #212121" x="311.782051" y="255.636238" transform="rotate(-0 311.782051 255.636238)">2025年 67.1万人</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 20.4px; font-family: 'Hiragino Sans'; text-anchor: middle; fill: #212121" x="300.62" y="38.352" transform="rotate(-0 300.62 38.352)">日本で生まれた日本人の出生数</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 601.24 330 
+L 1036.56 330 
+L 1036.56 44.352 
+L 601.24 44.352 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_9">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="601.24" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="601.24" y="351.96" transform="rotate(-0 601.24 351.96)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="673.793333" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="673.793333" y="351.96" transform="rotate(-0 673.793333 351.96)">2015</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="746.346667" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="746.346667" y="351.96" transform="rotate(-0 746.346667 351.96)">2020</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="818.9" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="818.9" y="351.96" transform="rotate(-0 818.9 351.96)">2025</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="891.453333" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="891.453333" y="351.96" transform="rotate(-0 891.453333 351.96)">2030</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="964.006667" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="964.006667" y="351.96" transform="rotate(-0 964.006667 351.96)">2035</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m687ab4c34b" x="1036.56" y="330" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="1036.56" y="351.96" transform="rotate(-0 1036.56 351.96)">2040</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mf9c3bafb51" x="601.24" y="307.645813" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="315.125813" transform="rotate(-0 594.24 315.125813)">60</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mf9c3bafb51" x="601.24" y="254.535871" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="262.015871" transform="rotate(-0 594.24 262.015871)">70</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#mf9c3bafb51" x="601.24" y="201.425929" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="208.905929" transform="rotate(-0 594.24 208.905929)">80</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#mf9c3bafb51" x="601.24" y="148.315986" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="155.795986" transform="rotate(-0 594.24 155.795986)">90</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#mf9c3bafb51" x="601.24" y="95.206044" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="102.686044" transform="rotate(-0 594.24 102.686044)">100</text>
+     </g>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle; fill: #212121" x="553.878594" y="187.176" transform="rotate(-90 553.878594 187.176)">万人</text>
+    </g>
+   </g>
+   <g id="line2d_26">
+    <path d="M 601.24 129.924545 
+L 615.750667 142.40485 
+L 630.261333 153.853229 
+L 644.772 164.26862 
+L 659.282667 173.702008 
+L 673.793333 182.247928 
+L 688.304 190.044468 
+L 702.814667 197.250956 
+L 717.325333 203.940153 
+L 731.836 210.096658 
+L 746.346667 215.753398 
+L 760.857333 220.935866 
+L 775.368 225.667962 
+L 789.878667 230.016604 
+L 804.389333 234.051897 
+L 818.9 237.848727 
+L 833.410667 241.505878 
+L 847.921333 245.144971 
+L 862.432 248.881255 
+L 876.942667 252.805018 
+L 891.453333 256.996454 
+L 905.964 261.536823 
+L 920.474667 266.488794 
+L 934.985333 271.865114 
+L 949.496 277.643475 
+L 964.006667 283.777143 
+L 978.517333 290.198666 
+L 993.028 296.827849 
+L 1007.538667 303.570156 
+L 1022.049333 310.329989 
+L 1036.56 317.016 
+" clip-path="url(#p249aa143aa)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #3f51b5; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 615.750667 63.741059 
+L 630.261333 85.654221 
+L 644.772 91.46498 
+L 659.282667 105.724468 
+L 673.793333 120.544798 
+L 688.304 135.128788 
+L 702.814667 148.866205 
+L 717.325333 161.401214 
+L 731.836 172.531996 
+L 746.346667 182.167201 
+L 760.857333 190.391276 
+L 775.368 197.333808 
+L 789.878667 203.108452 
+L 804.389333 207.88516 
+L 818.9 211.897616 
+L 833.410667 215.408714 
+L 847.921333 218.685066 
+L 862.432 221.921055 
+L 876.942667 225.215465 
+L 891.453333 228.615563 
+L 905.964 232.155341 
+L 920.474667 235.871444 
+L 934.985333 239.778211 
+L 949.496 243.86449 
+L 964.006667 248.117003 
+L 978.517333 252.538937 
+L 993.028 257.142507 
+L 1007.538667 261.939397 
+L 1022.049333 266.946071 
+L 1036.56 272.175276 
+" clip-path="url(#p249aa143aa)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #737dae; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 688.304 107.353881 
+L 702.814667 120.557013 
+L 717.325333 133.496188 
+L 731.836 146.009953 
+L 746.346667 155.98878 
+L 760.857333 165.008972 
+L 775.368 172.75612 
+L 789.878667 179.117097 
+L 804.389333 184.152982 
+L 818.9 188.074089 
+L 833.410667 191.234662 
+L 847.921333 194.009656 
+L 862.432 196.708172 
+L 876.942667 199.570267 
+L 891.453333 202.736682 
+L 905.964 206.235034 
+L 920.474667 210.016993 
+L 934.985333 214.008736 
+L 949.496 218.129005 
+L 964.006667 222.306633 
+L 978.517333 226.500194 
+L 993.028 230.708095 
+L 1007.538667 234.946269 
+L 1022.049333 239.237552 
+L 1036.56 243.606907 
+" clip-path="url(#p249aa143aa)" style="fill: none; stroke: #212121; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 760.857333 194.457904 
+L 775.368 219.608117 
+L 789.878667 233.778912 
+L 804.389333 225.185723 
+L 818.9 228.666549 
+L 833.410667 231.126602 
+L 847.921333 231.575912 
+L 862.432 231.413926 
+L 876.942667 231.730993 
+L 891.453333 232.522331 
+L 905.964 233.871323 
+L 920.474667 235.868257 
+L 934.985333 238.771778 
+L 949.496 242.120891 
+L 964.006667 245.866735 
+L 978.517333 249.951952 
+L 993.028 254.25067 
+L 1007.538667 258.698097 
+L 1022.049333 263.258117 
+L 1036.56 267.911079 
+" clip-path="url(#p249aa143aa)" style="fill: none; stroke: #999999; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 601.24 57.336 
+L 615.750667 68.222476 
+L 630.261333 75.432151 
+L 644.772 79.370253 
+L 659.282667 93.289306 
+L 673.793333 92.167624 
+L 688.304 107.292805 
+L 702.814667 123.807873 
+L 717.325333 138.543757 
+L 731.836 166.777533 
+L 746.346667 179.738484 
+L 760.857333 195.253491 
+L 775.368 216.955807 
+L 789.878667 240.04323 
+L 804.389333 261.879382 
+L 818.9 269.794357 
+" clip-path="url(#p249aa143aa)" style="fill: none; stroke: #212121; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 601.24 330 
+L 601.24 44.352 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 601.24 330 
+L 1036.56 330 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 20.4px; font-family: 'Hiragino Sans'; text-anchor: middle; fill: #212121" x="818.9" y="38.352" transform="rotate(-0 818.9 38.352)">各回の出生中位・死亡中位推計</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_9">
+     <path d="M 865.584375 143.952 
+L 1028.16 143.952 
+Q 1030.56 143.952 1030.56 141.552 
+L 1030.56 52.752 
+Q 1030.56 50.352 1028.16 50.352 
+L 865.584375 50.352 
+Q 863.184375 50.352 863.184375 52.752 
+L 863.184375 141.552 
+Q 863.184375 143.952 865.584375 143.952 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="line2d_31">
+     <path d="M 867.984375 61.512 
+L 879.984375 61.512 
+L 891.984375 61.512 
+" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #3f51b5; stroke-width: 1.5"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 12px; font-family: 'Hiragino Sans'; text-anchor: start; fill: #212121" x="901.584375" y="65.712" transform="rotate(-0 901.584375 65.712)">平成18年推計・総人口</text>
+    </g>
+    <g id="line2d_32">
+     <path d="M 867.984375 79.512 
+L 879.984375 79.512 
+L 891.984375 79.512 
+" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #737dae; stroke-width: 1.5"/>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 12px; font-family: 'Hiragino Sans'; text-anchor: start; fill: #212121" x="901.584375" y="83.712" transform="rotate(-0 901.584375 83.712)">平成24年推計・総人口</text>
+    </g>
+    <g id="line2d_33">
+     <path d="M 867.984375 97.512 
+L 879.984375 97.512 
+L 891.984375 97.512 
+" style="fill: none; stroke: #212121; stroke-width: 1.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 12px; font-family: 'Hiragino Sans'; text-anchor: start; fill: #212121" x="901.584375" y="101.712" transform="rotate(-0 901.584375 101.712)">平成29年推計・日本人</text>
+    </g>
+    <g id="line2d_34">
+     <path d="M 867.984375 115.512 
+L 879.984375 115.512 
+L 891.984375 115.512 
+" style="fill: none; stroke: #999999; stroke-width: 1.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 12px; font-family: 'Hiragino Sans'; text-anchor: start; fill: #212121" x="901.584375" y="119.712" transform="rotate(-0 901.584375 119.712)">令和5年推計・日本人</text>
+    </g>
+    <g id="line2d_35">
+     <path d="M 867.984375 133.512 
+L 879.984375 133.512 
+L 891.984375 133.512 
+" style="fill: none; stroke: #212121; stroke-width: 3; stroke-linecap: square"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 12px; font-family: 'Hiragino Sans'; text-anchor: start; fill: #212121" x="901.584375" y="137.712" transform="rotate(-0 901.584375 137.712)">実績・日本人</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8b8802cdd6">
+   <rect x="82.96" y="44.352" width="435.32" height="285.648"/>
+  </clipPath>
+  <clipPath id="p249aa143aa">
+   <rect x="601.24" y="44.352" width="435.32" height="285.648"/>
+  </clipPath>
+ </defs>
+</svg>

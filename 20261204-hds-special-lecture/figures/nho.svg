@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1080pt" height="345.6pt" viewBox="0 0 1080 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T12:46:42.497145</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6 
+L 1080 345.6 
+L 1080 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 82.96 301.2 
+L 535.573388 301.2 
+L 535.573388 44.352 
+L 82.96 44.352 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mbbde719489" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mbbde719489" x="103.533336" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="103.533336" y="323.16" transform="rotate(-0 103.533336 323.16)">2005</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mbbde719489" x="206.400015" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="206.400015" y="323.16" transform="rotate(-0 206.400015 323.16)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mbbde719489" x="309.266694" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="309.266694" y="323.16" transform="rotate(-0 309.266694 323.16)">2015</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mbbde719489" x="412.133373" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="412.133373" y="323.16" transform="rotate(-0 412.133373 323.16)">2020</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mbbde719489" x="515.000053" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="515.000053" y="323.16" transform="rotate(-0 515.000053 323.16)">2025</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <defs>
+       <path id="m4af46e40a3" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m4af46e40a3" x="82.96" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="75.96" y="308.68" transform="rotate(-0 75.96 308.68)">130</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="82.96" y="236.988" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="75.96" y="244.468" transform="rotate(-0 75.96 244.468)">135</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="82.96" y="172.776" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="75.96" y="180.256" transform="rotate(-0 75.96 180.256)">140</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="82.96" y="108.564" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="75.96" y="116.044" transform="rotate(-0 75.96 116.044)">145</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="82.96" y="44.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="75.96" y="51.832" transform="rotate(-0 75.96 51.832)">150</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle; fill: #212121" x="35.564063" y="172.776" transform="rotate(-90 35.564063 172.776)">病院</text>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 103.533336 95.7216 
+L 165.253343 95.7216 
+L 226.973351 121.4064 
+L 288.693358 134.2488 
+L 350.413366 147.0912 
+L 412.133373 172.776 
+L 473.853381 172.776 
+L 494.426717 172.776 
+L 515.000053 172.776 
+" clip-path="url(#p7231fda587)" style="fill: none; stroke: #3f51b5; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m555cbc6ae3" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #3f51b5"/>
+    </defs>
+    <g clip-path="url(#p7231fda587)">
+     <use xlink:href="#m555cbc6ae3" x="103.533336" y="95.7216" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="165.253343" y="95.7216" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="226.973351" y="121.4064" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="288.693358" y="134.2488" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="350.413366" y="147.0912" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="412.133373" y="172.776" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="473.853381" y="172.776" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="494.426717" y="172.776" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="515.000053" y="172.776" style="fill: #3f51b5; stroke: #3f51b5"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 82.96 301.2 
+L 82.96 44.352 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 82.96 301.2 
+L 535.573388 301.2 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 20.4px; font-family: 'Hiragino Sans'; text-anchor: middle; fill: #212121" x="309.266694" y="38.352" transform="rotate(-0 309.266694 38.352)">NHOの病院数</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 601.24 301.2 
+L 1053.853388 301.2 
+L 1053.853388 44.352 
+L 601.24 44.352 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mbbde719489" x="621.813336" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="621.813336" y="323.16" transform="rotate(-0 621.813336 323.16)">2005</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mbbde719489" x="724.680015" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="724.680015" y="323.16" transform="rotate(-0 724.680015 323.16)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mbbde719489" x="827.546694" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="827.546694" y="323.16" transform="rotate(-0 827.546694 323.16)">2015</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mbbde719489" x="930.413373" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="930.413373" y="323.16" transform="rotate(-0 930.413373 323.16)">2020</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mbbde719489" x="1033.280053" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle" x="1033.280053" y="323.16" transform="rotate(-0 1033.280053 323.16)">2025</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="601.24" y="301.2" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="308.68" transform="rotate(-0 594.24 308.68)">0</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="601.24" y="264.507429" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="271.987429" transform="rotate(-0 594.24 271.987429)">1</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="601.24" y="227.814857" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="235.294857" transform="rotate(-0 594.24 235.294857)">2</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="601.24" y="191.122286" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="198.602286" transform="rotate(-0 594.24 198.602286)">3</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="601.24" y="154.429714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="161.909714" transform="rotate(-0 594.24 161.909714)">4</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="601.24" y="117.737143" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="125.217143" transform="rotate(-0 594.24 125.217143)">5</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="601.24" y="81.044571" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="88.524571" transform="rotate(-0 594.24 88.524571)">6</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m4af46e40a3" x="601.24" y="44.352" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: end" x="594.24" y="51.832" transform="rotate(-0 594.24 51.832)">7</text>
+     </g>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 17px; font-family: 'Hiragino Sans'; text-anchor: middle; fill: #212121" x="576.725" y="172.776" transform="rotate(-90 576.725 172.776)">万床</text>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 621.813336 83.271811 
+L 683.533343 89.505878 
+L 745.253351 96.290335 
+L 806.973358 99.886207 
+L 868.693366 102.227193 
+L 930.413373 106.751387 
+L 992.133381 109.712477 
+L 1012.706717 112.134187 
+L 1033.280053 114.651298 
+" clip-path="url(#pcb9ebb5d94)" style="fill: none; stroke: #3f51b5; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#pcb9ebb5d94)">
+     <use xlink:href="#m555cbc6ae3" x="621.813336" y="83.271811" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="683.533343" y="89.505878" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="745.253351" y="96.290335" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="806.973358" y="99.886207" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="868.693366" y="102.227193" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="930.413373" y="106.751387" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="992.133381" y="109.712477" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="1012.706717" y="112.134187" style="fill: #3f51b5; stroke: #3f51b5"/>
+     <use xlink:href="#m555cbc6ae3" x="1033.280053" y="114.651298" style="fill: #3f51b5; stroke: #3f51b5"/>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 601.24 301.2 
+L 601.24 44.352 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 601.24 301.2 
+L 1053.853388 301.2 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 20.4px; font-family: 'Hiragino Sans'; text-anchor: middle; fill: #212121" x="827.546694" y="38.352" transform="rotate(-0 827.546694 38.352)">NHOの病床数（医療施設調査）</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7231fda587">
+   <rect x="82.96" y="44.352" width="452.613388" height="256.848"/>
+  </clipPath>
+  <clipPath id="pcb9ebb5d94">
+   <rect x="601.24" y="44.352" width="452.613388" height="256.848"/>
+  </clipPath>
+ </defs>
+</svg>
