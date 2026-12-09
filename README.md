@@ -14,6 +14,7 @@
 - `20261127-phuse-sdtm-rwd/` — SDTMとRWDの診療接点（PHUSE EU 2025 PRE_RE01 の要約8枚、他標準との比較とSDTMへの提案。AMED齋藤班 北山小班、2026-11-27）
 - `20261029-clinical-research-program/` — 新しい治療が患者に届くまで（臨床研究者育成プログラム、2026-10-29。37枚、← → で送る、f で全画面）
 - `20261112-jcmi46-jaspehr/` — カルテへの入力と同時に国際標準データへ：診療記録テンプレート（JASPEHR）へのCDISC標準の組み込み（第46回医療情報学連合大会、2026-11-15。17枚、← → で送る、f で全画面。読み原稿は `script.html`）
+- `20261210-academic-workshop-site/` — Japan CDISC Academic Workshop の Web ページ原案（CDISC 本部への依頼用、英語版 `academic-workshop-site-en.html`・日本語版 `academic-workshop-site-ja.html`。J3C の確認のための一時公開で、確認が済んだら消す。2026-12-10）
 - `self-introduction/` — 自己紹介（齋藤俊樹。20枚、「発表表示」か f で1枚ずつ表示）
 
 スライドの原稿と生成スクリプトは作成者の手元にあり、このリポジトリには生成した HTML と PDF だけを置く。

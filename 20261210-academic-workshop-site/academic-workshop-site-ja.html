@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="大学や病院の研究チームは、臨床研究でCDISC標準をどう使っているのか。国内外の実務者が、自らの経験をもとに紹介します。">
+  <title>Japan CDISC Academic Workshop | CDISC</title>
+  <link rel="alternate" hreflang="en" href="academic-workshop-site-en.html">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;650;700;750&amp;display=swap">
+  <style>
+*{box-sizing:border-box}
+:root{--navy:#134678;--deep:#103c67;--ink:#253849;--body:#475664;--muted:#526675;--line:#d4dfe5;--pale:#f1f6f8;--gold:#ddae54;--width:1120px}
+html{scroll-padding-top:24px}body{margin:0;color:var(--body);font:400 16px/1.65 "DM Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,Arial,sans-serif}a{color:var(--navy);text-underline-offset:.22em}a:hover{text-decoration:underline}a:focus-visible,summary:focus-visible{outline:3px solid #c07800;outline-offset:4px}
+h1,h2,h3,p,dl,dd,ul{margin:0}h1,h2,h3{color:var(--ink);line-height:1.2}h1,h2{letter-spacing:-.035em}h2{font-size:clamp(1.8rem,3.2vw,2.5rem)}h3{font-size:1.25rem}p+p{margin-top:.8rem}.wrap{width:min(calc(100% - 48px),var(--width));margin-inline:auto}.skip{position:absolute;left:8px;top:-80px;z-index:4;background:white;padding:10px}.skip:focus{top:8px}.top{border-top:5px solid var(--navy);background:#fff}.head,.nav,.langs,.footlinks,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:20px}.head{justify-content:space-between;padding-block:17px}.brand{font-size:33px;font-weight:750;letter-spacing:-.06em;line-height:1;color:var(--navy);text-decoration:none}.nav{gap:26px;font-size:.94rem}.nav a,.langs a,.footlinks a{text-decoration:none}.nav a:hover,.langs a:hover,.footlinks a:hover{text-decoration:underline}.langs{gap:9px;border-left:1px solid var(--line);padding-left:18px;font-size:.88rem}.langs [aria-current]{font-weight:700;color:var(--ink)}
+.hero{background:var(--navy);color:#fff;overflow:hidden}.hero-inner{position:relative;isolation:isolate;padding:clamp(42px,6vw,78px) 0}.hero-copy{position:relative;max-width:68%}.hero h1{font-size:clamp(2.4rem,5.2vw,4.75rem);font-weight:650;color:white;line-height:1.02}.hero h1 span{display:block}.hero p{color:#e2edf4;font-size:clamp(1.03rem,1.6vw,1.25rem);max-width:55ch;margin-top:20px}.map{position:absolute;z-index:-1;height:125%;width:44%;right:-1%;top:-12%;opacity:.93}
+.strip{background:var(--pale);border-bottom:1px solid var(--line)}.strip-in{display:flex;gap:20px;justify-content:space-between;align-items:center;padding-block:22px}.edition,.kicker,.year{display:block;color:var(--navy);font-size:.82rem;letter-spacing:.055em;font-weight:700}.edition{margin-bottom:3px}.date{color:var(--ink);font-weight:650;font-size:clamp(1.02rem,2vw,1.32rem)}.btn{display:inline-flex;gap:14px;align-items:center;justify-content:center;text-decoration:none;font-weight:650;font-size:.95rem;border:1px solid var(--navy);padding:10px 18px;min-height:44px;line-height:1.4}.primary{background:var(--navy);color:white}.light{background:white}.btn::after,.more::after{content:"→";display:inline-block}.more::after{margin-left:7px}.btn:hover{background:var(--deep);color:white;text-decoration:none}.more{font-weight:600}
+section.block{padding-block:clamp(38px,5.2vw,68px)}.intro,.org{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(25px,7vw,94px)}.intro p,.org p{margin-top:14px}.aud{border-left:3px solid #82b6ce;padding-left:24px}.aud h2,.org h3{font-size:1.35rem}.band{background:var(--pale)}.lead{max-width:78ch;margin:12px 0 24px}.row{display:grid;grid-template-columns:minmax(130px,1fr) 3.45fr;gap:26px;padding:15px 0;border-top:1px solid var(--line)}.row dt{color:var(--navy);font-weight:700;font-variant-numeric:tabular-nums}.row dd strong{display:block;color:var(--ink);font-size:1.07rem}.row:last-child{border-bottom:1px solid var(--line)}.actions{margin-top:22px}.cards,.metrics,.plans{display:grid;gap:20px}.cards{grid-template-columns:repeat(3,1fr);margin-top:24px}.card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:22px;border:1px solid var(--line);border-top:4px solid var(--navy)}.card h3{font-size:1.8rem}.card time{font-size:.91rem;color:var(--muted)}.card .more{margin-top:auto}.card p{margin:0}.metrics{grid-template-columns:repeat(3,1fr);margin:24px 0 16px;gap:0}.metric{padding:0 18px;border-left:1px solid #b3c7d1}.metric:first-child{padding-left:0;border:0}.metric dt{font-size:clamp(1.9rem,4.2vw,3.25rem);font-weight:650;color:var(--navy);line-height:1.15}.metric dd{font-size:.95rem;margin-top:5px}.note{font-size:.91rem;color:var(--muted)}.tbc{display:inline-block;border-left:3px solid #b37314;background:#fff4d8;color:#653f07;font-size:.88rem;padding:3px 8px;margin-top:7px}
+.sponsor{border-top:6px solid var(--navy)}.kicker{margin-bottom:8px}.plans{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}.plan{padding:23px 26px;background:#f3f6f8;border-top:4px solid #93a9b9}.plan.gold{background:#faf6ed;border-color:#c79b48}.price{display:block;color:var(--ink);font-size:1.65rem;font-weight:650;margin:10px 0 7px;line-height:1.3}.price small{font-size:.9rem;font-weight:500}.benefits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin-top:28px}.benefits h3{margin-bottom:8px}.call{padding:20px 24px;background:var(--pale);margin-top:25px}.call p{margin:0 0 10px}.faq{margin-top:20px;border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-size:1.05rem;color:var(--navy);font-weight:650;padding:14px 0}details p{padding:0 0 18px;max-width:75ch}.foot{background:var(--navy);color:white;padding:44px 0}.foot .brand,.foot a{color:white}.foot .wrap{display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}.foot small{display:block;margin-top:6px;color:#e1eaf2}.org h2{grid-column:1/-1}.org{row-gap:20px}.footlinks{font-size:.94rem}
+:lang(ja) h1,:lang(ja) h2{letter-spacing:-.025em}html[lang=ja] .hero-copy{max-width:71%}html[lang=ja] .hero p{max-width:36em}
+@media(max-width:800px){.nav{gap:14px}.head{gap:12px}.cards{grid-template-columns:1fr}.card{gap:7px}.metrics{grid-template-columns:repeat(2,1fr);gap:18px 0}.metric:nth-child(odd){border:0;padding-left:0}.intro,.org{gap:22px}.foot{padding:32px 0}}
+@media(max-width:650px){.wrap{width:calc(100% - 36px)}.head{display:grid;grid-template-columns:1fr auto;padding-block:12px}.head .nav{grid-column:1/-1;grid-row:2;border-top:1px solid var(--line);padding-top:8px;gap:8px 16px}.langs{border:0;padding:0}.hero-copy,html[lang=ja] .hero-copy{max-width:100%}.hero p{max-width:29ch}.map{opacity:.18;right:-23%;width:78%}.strip-in,.intro,.org,.plans,.benefits{display:grid;grid-template-columns:1fr}.strip-in{gap:12px}.strip-in .btn{justify-self:start}.aud{padding-left:16px}.row{grid-template-columns:1fr;gap:3px}.plans,.benefits{gap:18px}.plan,.call,.card{padding:17px}.org h2{grid-column:auto}.actions{gap:12px}.footlinks{gap:10px 20px}}
+@media print{.top,.skip,.map,.langs,.footlinks{display:none}.hero,.foot,.band,.strip{background:white;color:#222}.hero h1,.hero p,.foot .brand,.foot small{color:#222}.hero-inner,section.block,.foot{padding-block:16px}.plan,.card,details,.row{break-inside:avoid}}
+  </style>
+</head>
+<body>
+<div class="draft-banner" style="background:#ddae54;color:#253849;padding:8px 16px;text-align:center;font-size:14px;font-weight:600">CDISC・J3C の確認用の原案です。CDISC の公式ページではありません。[TBC] の箇所は確認中です。</div>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top"><div class="wrap head">
+  <a class="brand" href="https://www.cdisc.org/" aria-label="CDISCホーム">CDISC</a>
+  <nav class="nav" aria-label="ページ内メニュー"><a href="#about">開催趣旨</a>
+    <a href="#program">2026年度のプログラム</a>
+    <a href="#past">過去の開催</a>
+    <a href="#sponsorship">協賛</a></nav>
+  <nav class="langs" aria-label="表示言語"><a href="academic-workshop-site-en.html" hreflang="en" lang="en">English</a><span aria-hidden="true">/</span><span aria-current="page">日本語</span></nav>
+</div></header>
+<main id="main">
+  <header>
+    <div class="hero"><div class="wrap hero-inner"><svg class="map" aria-hidden="true" focusable="false" viewBox="-45 -20 380 325" xmlns="http://www.w3.org/2000/svg">
+  <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d4edf8" stroke-opacity=".16" stroke-width=".8"/></pattern></defs>
+  <rect x="-45" y="-20" width="380" height="325" fill="url(#grid)"/>
+  <g fill="none" stroke="#9fc9de" stroke-width=".8" opacity=".45"><path d="M-40 228Q54 39 299 60M-24 255Q97 99 346 123M6 280Q94 147 344 150"/></g>
+  <path fill="#a4cbdc" stroke="#cee4ed" stroke-width=".9" d="M223.3 140.7L209.4 158.9L209.6 177.4L204.0 191.8L206.6 200.8L198.8 213.5L179.6 222.0L153.3 223.1L131.9 243.6L121.8 236.7L121.2 223.3L95.1 227.2L77.4 235.7L59.8 236.1L75.0 249.3L65.0 279.9L55.3 287.5L48.0 280.5L51.7 264.2L42.2 259.0L36.1 246.7L50.3 241.1L58.2 229.8L73.3 220.5L84.3 208.2L114.1 202.8L130.2 206.5L145.9 174.5L155.9 183.1L177.9 165.1L186.4 158.1L195.8 136.1L193.3 115.9L199.6 104.5L215.5 101.2L223.7 126.2L223.3 140.7ZM264.2 54.7L274.8 47.1L278.1 67.3L255.9 72.2L242.8 90.1L219.2 77.8L211.0 97.5L194.3 97.7L192.3 79.9L199.7 66.0L215.7 65.0L220.1 40.1L224.5 26.1L242.1 44.8L253.7 50.9L264.2 54.7ZM80.6 243.7L88.9 232.9L97.4 235.0L103.6 227.4L114.6 231.3L116.5 237.5L108.1 248.4L101.9 242.6L94.2 246.8L90.2 257.3L80.4 252.2L80.6 243.7Z"/>
+</svg>
+      <div class="hero-copy"><h1>Japan CDISC <span>Academic Workshop</span></h1><p>大学や病院の研究チームは、臨床研究でCDISC標準をどう使っているのか。国内外の実務者が、自らの経験をもとに紹介します。</p></div>
+    </div></div>
+    <div class="strip"><div class="wrap strip-in"><div><span class="edition">2026 Japan Academic Workshop</span>
+      <div class="date"><time datetime="2027-01-22T13:00:00+09:00">2027年1月22日（金）13:00〜17:20（日本時間）</time></div><div>オンライン開催・参加無料</div></div>
+      <a class="btn primary" href="https://events.teams.microsoft.com/event/037a81b4-2e4b-491a-9809-4d9a87b23218@078244a1-de67-4c9e-9088-986d7f110a37">参加を申し込む</a>
+    </div></div>
+  </header>
+  <section class="block wrap intro" id="about">
+    <div><h2>開催趣旨</h2><p>医師主導治験や患者レジストリでは、集めるデータも、その後の使い方も異なります。2016年に始まったこのワークショップでは、大学や病院の研究チームが、データの収集・管理・解析にCDISC標準をどう取り入れたかを紹介します。AROの責任者や研究代表者は、世界の動向を知り、自施設で標準を導入する意義を説明する手掛かりを得られます。データマネジャーや統計家は、担当する研究で使える方法を国内外の事例から学べます。</p></div>
+    <div class="aud"><h2>主な対象</h2><p>大学病院、研究機関、ARO（アカデミック・リサーチ・オーガニゼーション）で臨床研究に携わるデータマネジャー、生物統計家、研究者、研究支援担当者が主な対象です。アカデミアでの標準活用に関心のある製薬企業、開発業務受託機関（CRO）、規制当局の方にもご参加いただけます。</p></div>
+  </section>
+  <section class="block band" id="program"><div class="wrap">
+    <h2>講演形式とプログラム</h2><p class="lead">米州、日本、欧州の演者が登壇する半日のウェビナーです。演者に直接質問できるよう、ライブでの講演を基本としています。2026年度は、試験デザインから国内の実装事例、検証ツールの実演までを取り上げます。以下は暫定プログラムの主な講演枠です。時刻はすべて日本時間です。</p>
+    <dl><div class="row"><dt>13:05〜14:20</dt><dd><strong>試験計画から総括報告書まで</strong>CDISC標準の今後、AIと次世代のモデルを使った臨床試験、試験情報の流れを電子化するDigital Data Flowの導入課題を取り上げます。</dd></div>
+      <div class="row"><dt>14:25〜15:25</dt><dd><strong>国内のアカデミアとCJUGの実践</strong>日本のユーザーグループ（CJUG）で取り組む模擬臨床試験、解析用データとデータ収集の標準を扱うチームの活動、SDTM関連資料の利用実態を紹介します。</dd></div>
+      <div class="row"><dt>15:35〜17:15</dt><dd><strong>国際標準の動向とツールの実演</strong>CDISC 360i、小児移植領域の標準調和、独自のルールを使ったCDISC COREの実演、解析データモデル（ADaM）の最新動向を紹介します。</dd></div></dl>
+    <div class="actions"><a class="btn light" href="https://www.cdisc.org/events/interchange/2027-japan-academic-workshop/program">暫定プログラムの全体を見る</a><a class="more" href="https://www.cdisc.org/events/interchange/2027-japan-academic-workshop">CDISC公式の開催案内</a></div>
+  </div></section>
+  <section class="block wrap" id="past"><h2>過去のワークショップ</h2>
+    <div class="cards"><article class="card"><h3>2023年度</h3><time datetime="2023-11-17">2023年11月17日・オンライン</time><p>Jon Nevilleが観察研究でのSDTMの使い方を、Christina Reithが参加者ごとのデータを用いたメタアナリシスの事例を紹介しました。</p><a class="more" href="https://www.cdisc.org/events/interchange/2023-japan-academic-workshop/program">プログラム</a></article>
+      <article class="card"><h3>2024年度</h3><time datetime="2024-11-15">2024年11月15日・オンライン</time><p>ICH M11と試験計画書の電子化、国内の医師主導治験への標準導入、欧州でのリアルワールドデータの再利用を取り上げました。J3Cの開催記録によると、参加登録は131人でした。</p><span class="tbc">[TBC: 2024年度のプログラムのページへのリンク]</span></article>
+      <article class="card"><h3>2025年度</h3><time datetime="2025-11-21">2025年11月21日・オンライン</time><p>3セッションで10演題を発表しました。Kaoru MinegishiがVivliを活用した研究を、Matsuo Yamamotoが病院でCDISC標準を使い業務を改善した事例を紹介しました。</p><a class="more" href="https://www.cdisc.org/events/interchange/2025-japan-academic-workshop/program">プログラム</a></article></div>
+  </section>
+  <section class="block band" id="numbers"><div class="wrap"><h2>数字で見る開催実績</h2>
+    <dl class="metrics"><div class="metric"><dt>134人</dt><dd>2023年度の参加登録者（Cvent）</dd></div>
+      <div class="metric"><dt>124人</dt><dd>2023年度の当日視聴者（Zoom、重複を除く）</dd></div>
+      <div class="metric"><dt>約130人</dt><dd>2025年度のオンライン参加者（J3C趣意書）</dd></div></dl>
+    <p class="tbc">[TBC: 年度別の参加国数]</p>
+  </div></section>
+  <section class="block sponsor" id="sponsorship"><div class="wrap">
+    <span class="kicker">2026 Japan Academic Workshop</span><h2>協賛のご案内</h2><p class="lead">研究のデータをどのように収集し、解析するかを決める大学・医療機関の方々に、CDISC標準を学ぶ場で貴社の取り組みを紹介できます。2025年度の参加者リストには、大学・病院に所属する方、データマネジャー、統計家、部門の責任者に加え、企業や規制当局の方も含まれています。</p>
+    <div class="plans"><article class="plan"><h3>Silver</h3><span class="price">USD 1,000 <small>（約15万円）</small></span><p>開会時の紹介、各媒体へのロゴ掲載、参加者リストの提供など、以下の共通特典をご利用いただけます。</p></article>
+      <article class="plan gold"><h3>Gold</h3><span class="price">USD 1,500 <small>（約22.5万円）</small></span><p>共通特典に加え、個別セッションの協賛企業として社名とロゴを掲出し、貴社制作の30秒動画を会期中に1回放映します。先着4社までです。</p></article></div>
+    <div class="benefits"><div><h3>開催前のご紹介</h3><p>CDISCの開催案内ページ、登録ページ、案内メールに企業ロゴを掲載します。参加登録者にお送りする開催前のメールには、社名・ロゴとともに紹介文も掲載できます。</p></div>
+      <div><h3>当日のご紹介</h3><p>開会時に主催者が社名を紹介し、ロゴを投影します。休憩中もスライドにロゴを表示します。Goldでは、個別セッションのテーマとともに協賛企業名を参加者にご覧いただけます。</p></div>
+      <div><h3>参加者との接点</h3><p>開催前後に、CDISCが登録時の条件に沿ってリストを提供します。基本の項目は氏名と所属です。マーケティング用の連絡先は、情報提供の対象となる方のうち、共有に同意された方の分を提供します。</p></div>
+      <div><h3>協賛金の使途</h3><p>協賛金は、参加費を無料に保つための運営と、講演を日本語で学ぶための支援に充てます。今年度は英語講演にAIによる日本語字幕を用意します。録画に翻訳音声を加える取り組みも協賛の使途の一つで、講演を見直したり、施設内の研修に役立てたりできます。</p><p class="tbc">[TBC: 2026年度の録画における協賛ロゴ・動画の掲載範囲と期間]</p></div></div>
+    <div class="call"><p>申込期限は2026年12月18日です。お問い合わせはCDISC公式フォームで「CDISC Sponsorships」をお選びください。</p><div class="actions"><a class="btn primary" href="https://www.cdisc.org/form/2027_japan_academic_workshop_spo">協賛を申し込む</a><a class="more" href="https://www.cdisc.org/contact">CDISCに問い合わせる</a></div></div>
+  </div></section>
+  <section class="block band" id="organizers"><div class="wrap org"><h2>主催・運営</h2>
+    <div><h3>主催　CDISC</h3><p>Clinical Data Interchange Standards Consortiumは、臨床研究データの国際標準を開発する非営利団体です。本ワークショップを主催し、参加登録と協賛申込の受付、講演アーカイブの公開を担います。</p></div>
+    <div><h3>運営　J3C</h3><p>Japan CDISC Coordinating Committeeは、日本の研究現場とCDISC本部をつなぐ委員会です。プログラムの企画、演者の選定・依頼、当日の司会、国内での協賛募集を担います。</p><p><a class="more" href="https://www.cdisc.org/partnerships/coordinating-committees/japan">J3Cについて</a></p></div>
+  </div></section>
+  <section class="block wrap" id="faq"><h2>よくあるご質問</h2><div class="faq">
+    <details><summary>登録ページに「2027」とあるのはなぜですか。</summary><p>このページでは日本の年度に合わせて「2026 Japan Academic Workshop」と呼んでいます。CDISCの登録ページは開催年で表記しており、どちらも2027年1月22日（金）のワークショップです。</p></details>
+    <details><summary>当日の参加方法と字幕の見方を教えてください。</summary><p>Microsoft Teamsのウェビナーに無料で登録すると、参加用リンクがメールで届きます。英語講演のAI日本語字幕は別のリンクでご覧いただけます。字幕の視聴方法は開催前に登録者へご案内します。</p></details>
+    <details open><summary>講演は後日視聴できますか。</summary><p>録画については、CDISC公式の開催案内をご確認ください。<br><span class="tbc">[TBC: 2026年度の録画の公開日と視聴条件]</span></p></details>
+  </div></section>
+</main>
+<footer class="foot"><div class="wrap"><div><a class="brand" href="https://www.cdisc.org/" aria-label="CDISCホーム">CDISC</a><small>Clinical Data Interchange Standards Consortium</small></div>
+  <nav class="footlinks" aria-label="関連リンク"><a href="https://www.cdisc.org/events/conferences/landing">CDISCのイベント</a><a href="#past">過去の開催</a><a href="https://www.cdisc.org/contact">CDISCに問い合わせる</a></nav>
+</div></footer>
+</body>
+</html>
