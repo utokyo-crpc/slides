@@ -22,6 +22,20 @@ section.block{padding-block:clamp(38px,5.2vw,68px)}.intro,.org{display:grid;grid
 @media(max-width:650px){.wrap{width:calc(100% - 36px)}.head{display:grid;grid-template-columns:1fr auto;padding-block:12px}.head .nav{grid-column:1/-1;grid-row:2;border-top:1px solid var(--line);padding-top:8px;gap:8px 16px}.langs{border:0;padding:0}.hero-copy,html[lang=ja] .hero-copy{max-width:100%}.hero p{max-width:29ch}.map{opacity:.18;right:-23%;width:78%}.strip-in,.intro,.org,.plans,.benefits{display:grid;grid-template-columns:1fr}.strip-in{gap:12px}.strip-in .btn{justify-self:start}.aud{padding-left:16px}.row{grid-template-columns:1fr;gap:3px}.plans,.benefits{gap:18px}.plan,.call,.card{padding:17px}.org h2{grid-column:auto}.actions{gap:12px}.footlinks{gap:10px 20px}}
 @media print{.top,.skip,.map,.langs,.footlinks{display:none}.hero,.foot,.band,.strip{background:white;color:#222}.hero h1,.hero p,.foot .brand,.foot small{color:#222}.hero-inner,section.block,.foot{padding-block:16px}.plan,.card,details,.row{break-inside:avoid}}
   </style>
+  <style>
+.strip-in>.strip-item{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.strip-item+.strip-item{border-left:1px solid var(--line);padding-left:24px}
+.cards{grid-template-columns:repeat(6,1fr)}
+.card{grid-column:span 2}
+.card.wide{grid-column:span 3}
+.card.next{border-top-color:var(--gold)}
+.card .edition{margin-bottom:-6px}
+.card .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px 20px}
+.card .links .more{margin-top:0}
+.subhead{font-size:1.2rem;margin:4px 0 6px}
+@media(max-width:800px){.cards{grid-template-columns:1fr}.card,.card.wide{grid-column:auto}}
+@media(max-width:650px){.strip-item+.strip-item{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:12px}}
+  </style>
 </head>
 <body>
 <div class="draft-banner" style="background:#ddae54;color:#253849;padding:8px 16px;text-align:center;font-size:14px;font-weight:600">DRAFT for review by CDISC and J3C. This is not an official CDISC page. It invites sponsors for the 2027 Japan Academic Workshop (expected in late 2027 or early 2028), not for the 2026 workshop on 22 January 2027. Items marked [TBC] are still being confirmed.</div>
@@ -30,8 +44,7 @@ section.block{padding-block:clamp(38px,5.2vw,68px)}.intro,.org{display:grid;grid
   <a class="brand" href="https://www.cdisc.org/" aria-label="CDISC home">CDISC</a>
   <nav class="nav" aria-label="On this page"><a href="#about">About</a>
     <a href="#program">2026 program</a>
-    <a href="#past">Past workshops</a>
-    <a href="#future">Future workshops</a>
+    <a href="#editions">Workshops by year</a>
     <a href="#sponsorship">Sponsorship</a></nav>
   <nav class="langs" aria-label="Language"><span aria-current="page">English</span><span aria-hidden="true">/</span><a href="academic-workshop-site-ja.html" hreflang="ja" lang="ja">日本語</a></nav>
 </div></header>
@@ -45,9 +58,9 @@ section.block{padding-block:clamp(38px,5.2vw,68px)}.intro,.org{display:grid;grid
 </svg>
       <div class="hero-copy"><h1>Japan CDISC <span>Academic Workshop</span></h1><p>How do research teams put CDISC standards to work? Learn from the people using them in universities and hospitals in Japan and around the world.</p></div>
     </div></div>
-    <div class="strip"><div class="wrap strip-in"><div><span class="edition">Next · 2027 Japan Academic Workshop</span>
-      <div class="date">Expected in late 2027 or early 2028</div><div>The date and format will be announced here. Sponsorship details will follow early enough for next year’s budget.</div></div>
-      <a class="btn primary" href="#sponsorship">Sponsor the workshop</a>
+    <div class="strip"><div class="wrap strip-in">
+      <div class="strip-item"><span class="edition">2026 · Most recent</span><div class="date"><time datetime="2027-01-22T13:00:00+09:00">Friday, 22 January 2027 · 13:00–17:20 JST</time></div><div>Free online workshop</div><a class="more" href="https://events.teams.microsoft.com/event/037a81b4-2e4b-491a-9809-4d9a87b23218@078244a1-de67-4c9e-9088-986d7f110a37">Register</a></div>
+      <div class="strip-item"><span class="edition">2027 · Next</span><div class="date">Expected in late 2027 or early 2028</div><div>Sponsorship details will follow early enough for next year’s budget</div><a class="more" href="#sponsorship">Sponsor the workshop</a></div>
     </div></div>
   </header>
   <section class="block wrap intro" id="about">
@@ -55,19 +68,19 @@ section.block{padding-block:clamp(38px,5.2vw,68px)}.intro,.org{display:grid;grid
     <div class="aud"><h2>Who should attend?</h2><p>The program is designed for clinical data managers, biostatisticians, investigators and research support staff at universities, hospitals and academic research organizations (AROs). Colleagues in pharmaceutical companies, contract research organizations (CROs) and regulatory agencies with an interest in academic research are welcome.</p></div>
   </section>
   <section class="block band" id="program"><div class="wrap">
-    <h2>Program format</h2><p class="lead">Speakers from the Americas, Japan and Europe join a half-day webinar. The workshop favors live presentations so participants can ask questions directly. The most recent edition, the 2026 Japan Academic Workshop, takes place online on Friday, 22 January 2027, 13:00–17:20 JST, free of charge. Its preliminary program moves from study design to examples of implementation and a live demonstration. All times below are in Japan Standard Time (UTC+9).</p>
+    <h2>Program format</h2><p class="lead">Speakers from the Americas, Japan and Europe join a half-day webinar. The workshop favors live presentations so participants can ask questions directly.</p>
+    <h3 class="subhead">2026 preliminary program (22 January 2027)</h3><p>The program moves from study design to examples of implementation and a live demonstration. All times below are in Japan Standard Time (UTC+9).</p>
     <dl><div class="row"><dt>13:05–14:20</dt><dd><strong>From protocol to study report</strong>CDISC’s direction, the use of AI and next-generation models in clinical trials, and the challenges of adopting the Digital Data Flow approach.</dd></div>
       <div class="row"><dt>14:25–15:25</dt><dd><strong>How Japanese research teams use the standards</strong>Academic teams share their experience with the CDISC Japan User Group (CJUG), including a mock clinical trial, work on analysis and data collection standards, and a survey on the use of SDTM resources.</dd></div>
       <div class="row"><dt>15:35–17:15</dt><dd><strong>Standards in development and in practice</strong>CDISC 360i, harmonizing standards for pediatric transplantation, a live CDISC CORE demonstration with custom rules, and developments in the Analysis Data Model (ADaM).</dd></div></dl>
     <div class="actions"><a class="btn light" href="https://www.cdisc.org/events/interchange/2027-japan-academic-workshop/program">View the full preliminary program</a><a class="more" href="https://www.cdisc.org/events/interchange/2027-japan-academic-workshop">CDISC event page</a><a class="more" href="https://events.teams.microsoft.com/event/037a81b4-2e4b-491a-9809-4d9a87b23218@078244a1-de67-4c9e-9088-986d7f110a37">Register for the 2026 workshop</a></div>
   </div></section>
-  <section class="block wrap" id="past"><h2>Past workshops</h2>
+  <section class="block wrap" id="editions"><h2>Workshops by year</h2>
     <div class="cards"><article class="card"><h3>2023</h3><time datetime="2023-11-17">17 November 2023 · Online</time><p>Jon Neville discussed SDTM for observational studies. Christina Reith showed how it can support meta-analysis of individual participant data.</p><a class="more" href="https://www.cdisc.org/events/interchange/2023-japan-academic-workshop/program">Program</a></article>
       <article class="card"><h3>2024</h3><time datetime="2024-11-15">15 November 2024 · Online</time><p>The program connected ICH M11 and digital protocols with Japanese experience implementing standards in investigator-initiated trials. It also covered reuse of European real-world data. J3C recorded 131 registrations.</p><span class="tbc">[TBC: Link to the 2024 program page]</span></article>
-      <article class="card"><h3>2025</h3><time datetime="2025-11-21">21 November 2025 · Online</time><p>Three sessions brought together 10 presentations. Kaoru Minegishi discussed research through Vivli, and Matsuo Yamamoto described how a hospital team used CDISC to improve its workflows.</p><a class="more" href="https://www.cdisc.org/events/interchange/2025-japan-academic-workshop/program">Program</a></article></div>
-  </section>
-  <section class="block wrap" id="future"><h2>Future workshops</h2>
-    <div class="cards"><article class="card"><h3>2027</h3><span class="edition">2027 Japan Academic Workshop</span><time>Late 2027 or early 2028 (expected)</time><p>The next workshop after the 2026 edition on 22 January 2027. The date and sponsorship levels and fees will be posted here as soon as they are set, early enough for sponsors to include the workshop in next year’s budget.</p><a class="more" href="#sponsorship">Sponsorship</a><span class="tbc">[TBC: Date of the 2027 workshop and sponsorship levels and fees.]</span></article></div>
+      <article class="card"><h3>2025</h3><time datetime="2025-11-21">21 November 2025 · Online</time><p>Three sessions brought together 10 presentations. Kaoru Minegishi discussed research through Vivli, and Matsuo Yamamoto described how a hospital team used CDISC to improve its workflows.</p><a class="more" href="https://www.cdisc.org/events/interchange/2025-japan-academic-workshop/program">Program</a></article>
+      <article class="card wide"><span class="edition">Most recent</span><h3>2026</h3><time datetime="2027-01-22">22 January 2027 · Online</time><p>CDISC’s direction and Digital Data Flow, Japanese academic experience through CJUG, and demonstrations of CDISC 360i and CDISC CORE. English talks have AI-generated Japanese captions.</p><div class="links"><a class="more" href="https://www.cdisc.org/events/interchange/2027-japan-academic-workshop/program">Program</a><a class="more" href="https://events.teams.microsoft.com/event/037a81b4-2e4b-491a-9809-4d9a87b23218@078244a1-de67-4c9e-9088-986d7f110a37">Register</a></div></article>
+      <article class="card wide next"><span class="edition">Next · Sponsors welcome</span><h3>2027</h3><time>Late 2027 or early 2028 (expected)</time><p>The next workshop after the 2026 edition. The date and sponsorship levels and fees will be posted here as soon as they are set, early enough for sponsors to include the workshop in next year’s budget.</p><span class="tbc">[TBC: Date of the 2027 workshop and sponsorship levels and fees.]</span><div class="links"><a class="more" href="#sponsorship">Sponsorship</a></div></article></div>
   </section>
   <section class="block band" id="numbers"><div class="wrap"><h2>By the numbers</h2>
     <dl class="metrics"><div class="metric"><dt>134</dt><dd>Registrations in Cvent, 2023</dd></div>
@@ -96,7 +109,7 @@ section.block{padding-block:clamp(38px,5.2vw,68px)}.intro,.org{display:grid;grid
   </div></section>
 </main>
 <footer class="foot"><div class="wrap"><div><a class="brand" href="https://www.cdisc.org/" aria-label="CDISC home">CDISC</a><small>Clinical Data Interchange Standards Consortium</small></div>
-  <nav class="footlinks" aria-label="Related links"><a href="https://www.cdisc.org/events/conferences/landing">CDISC events</a><a href="#past">Workshop archive</a><a href="https://www.cdisc.org/contact">Contact CDISC</a></nav>
+  <nav class="footlinks" aria-label="Related links"><a href="https://www.cdisc.org/events/conferences/landing">CDISC events</a><a href="#editions">Workshops by year</a><a href="https://www.cdisc.org/contact">Contact CDISC</a></nav>
 </div></footer>
 </body>
 </html>
